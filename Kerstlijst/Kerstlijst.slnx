@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Kerstlijst.Domain/Kerstlijst.Domain.csproj" />
+  <Project Path="Kerstlijst.Persistence/Kerstlijst.Persistence.csproj" />
+  <Project Path="Kerstlijst/Kerstlijst.csproj" />
+</Solution>
