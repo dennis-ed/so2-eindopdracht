@@ -19,6 +19,19 @@
 - **Gevolgen:** leeftijd wordt niet zomaar opgeslagen, is actueel.
 - **Alternatief:** ik zou het kunnen bewaren als een veld, maar de leeftijd zou dan na een verjaardag fout zijn (leeftijd verandert, maar een bewaard getal niet).
 
+### 4. Geschenk heeft eigen regels
+- **Probleem:** een geschenk zonder titel en/of met een negatieve prijs mag niet bestaan.
+- **Oplossing:** controles zit in de 'set' van de 'Titel' & 'Prijs'. Alleen titel zit in de constructor want alleen die is verplicht.
+- **Gevolgen:** elk applicatie scherm krijgt dezelfde controles.
+- **Alternatief:** alle velden in de constructor zetten. Niet gedaan want de meeste zijn optioneel.
+
+### 5. Geschenk bewaart enkel ID van ontvanger
+- **Probleem:** een geschenk moet gekoppeld zijn aan een persoon, en die persoon kan gewijzigd worden.
+- **Oplossing:** Geschenk bewaart OntvangerId, niet hele persoon.
+- **Gevolgen:** na een wijziging van de persoon (bv. naam), zal de koppeling nog steeds kloppen. 
+- **Alternatief:** heel de persoon bewaren in Geschenk. Niet gedaan want je kan een kopie krijgen die verouderd zal zijn.<br>
+ -> bv. bij Personen staat "Dennis" en in het geschenk zit een kopie "Dennis". Verander ik de naam bij Personen naar "Dennniz", dan staat er in het geschenk nog steeds "Dennis".
+
 ## Problemen
 
 ### 1. Eerste test bouwen van de app
