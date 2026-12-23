@@ -32,6 +32,10 @@
 - **Alternatief:** heel de persoon bewaren in Geschenk. Niet gedaan want je kan een kopie krijgen die verouderd zal zijn.<br>
  -> bv. bij Personen staat "Dennis" en in het geschenk zit een kopie "Dennis". Verander ik de naam bij Personen naar "Dennniz", dan staat er in het geschenk nog steeds "Dennis".
 
+### 6. Interfaces voor opslag
+- **Probleem:** Domain moet personen en geschenken kunnen opslaan, maar mag niet afhankelijk zijn van de database.
+- **Oplossing:** interfaces aanmaken voor Persoon en Geschenk, ze staan in Domain en zeggen enkel wat de opslag moet doen.
+
 ## Problemen
 
 ### 1. Eerste test bouwen van de app
