@@ -41,6 +41,15 @@
 - **Oplossing:** de repositories voeren de interfaces uit, en krijgen allebei LiteDatabase mee via hun constructor (dependency injection).
 - **Alternatief:** 1 repository voor alles, niet gedaan want die repository heeft dan meerdere taken.
 
+### 8. Services tussen schermen en repositories
+- **Probleem:** andere schermen moeten ook veranderingen weten (persoon gewijzigd, ...).
+- **Oplossing:** de 2 services laten eerst de repository de wijziging bewaren en daarna sturen ze een message.
+
+### 9. Messaging om schermen te vernieuwen
+- **Probleem:** na een wijziging moeten andere schermen de gewijzigde gegevens tonen
+- **Oplossing:** services sturen een message via IMessenger (JokeService.cs oefening), schermen luisteren en laden opnieuw.
+- **Alternatief:** de gegevens, lijsten, ... zou je kunnen refreshen, maar de opdracht vraagt messaging.
+
 ## Problemen
 
 ### 1. Eerste test bouwen van de app
