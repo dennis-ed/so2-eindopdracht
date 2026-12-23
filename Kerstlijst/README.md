@@ -36,6 +36,11 @@
 - **Probleem:** Domain moet personen en geschenken kunnen opslaan, maar mag niet afhankelijk zijn van de database.
 - **Oplossing:** interfaces aanmaken voor Persoon en Geschenk, ze staan in Domain en zeggen enkel wat de opslag moet doen.
 
+### 7. Repository per soort
+- **Probleem:** personen en geschenken moeten bewaard blijven na afsluiten applicatie.
+- **Oplossing:** de repositories voeren de interfaces uit, en krijgen allebei LiteDatabase mee via hun constructor (dependency injection).
+- **Alternatief:** 1 repository voor alles, niet gedaan want die repository heeft dan meerdere taken.
+
 ## Problemen
 
 ### 1. Eerste test bouwen van de app

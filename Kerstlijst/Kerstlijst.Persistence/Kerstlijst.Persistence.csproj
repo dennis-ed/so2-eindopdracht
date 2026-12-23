@@ -10,4 +10,8 @@
       <ProjectReference Include="..\Kerstlijst.Domain\Kerstlijst.Domain.csproj" />
     </ItemGroup>
 
+    <ItemGroup>
+      <PackageReference Include="LiteDB" Version="5.0.21" />
+    </ItemGroup>
+
 </Project>
