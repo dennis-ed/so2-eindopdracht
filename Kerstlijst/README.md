@@ -50,6 +50,12 @@
 - **Oplossing:** services sturen een message via IMessenger (JokeService.cs oefening), schermen luisteren en laden opnieuw.
 - **Alternatief:** de gegevens, lijsten, ... zou je kunnen refreshen, maar de opdracht vraagt messaging.
 
+### 10. ViewModelBase
+- **Probleem:** scherm toont niet zelf een aangepaste waarde
+- **Oplossing:** ViewModelBase voert INotifyPropertyChanged uit, SetProperty gaat nieuwe/aangepaste waarde opslaan en gaat doorgeven met OnPropertChanged.
+- **Gevolgen:** alle ViewModels erven deze klasse.
+- **Alternatief:** elke ViewModels die we moeten maken, eigen code geven die nieuwe waardes bewaart en toont. Dit is extra veel code, makkelijker om een ViewModelBase aan te maken.
+
 ## Problemen
 
 ### 1. Eerste test bouwen van de app
